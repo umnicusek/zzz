@@ -1,0 +1,36 @@
+#задание 1
+minutes = int(input("введите количество минут:"))
+hours = minutes / 60
+remaining_minutes = minutes % 60
+print(hours)
+print(remaining_minutes)
+#задание 2
+a = int(input("рекомендуемый минимум сна (часов):"))
+b = int(input("рекомендуемый максимум сна (часов):"))
+h = int(input("сколько спит аня (часов):"))
+if h < a:
+    print("недосып")
+elif h > b:
+    print("пересып")
+else:
+    print("это нормально")
+#задание 3
+import math
+a = float("Введите сторону a:")
+b = float("Введите сторону b:")
+c = float("Введите сторону c:")
+if a+b>c and a+c>b and b+c>a:
+    p = (a+b+c) / 2
+    area = math.sqrt(p*(p-a)*(p-b)*(p-c))
+    print(f"площадь треугольника:{area}")
+else:
+    print("треугольник с такими сторонами не существует")
+#задание 4
+pi = 3.14
+figure_type = input("введите тип фигуры(треугольник, прямоугольник, прямоугольник, круг):")
+if figure_type == "треугольник":
+    a = float(input("введите сторону a:"))
+    b = float(input("введите сторону b:"))
+    c = float(input("введите сторону c:"))
+    p = (a + b + c) / 2
+    area = math.sqrt(p * )
